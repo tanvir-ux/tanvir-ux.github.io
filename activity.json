@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-01T02:24:20Z",
+  "updated_at": "2026-12-02T02:51:17Z",
   "items": [
+    {
+      "title": "opened PR: [java] Model Pipe.open for Pulse resource leaks",
+      "href": "https://github.com/meta/infer/pull/2343",
+      "repo": "meta/infer",
+      "created_at": "2026-12-01T14:14:05Z"
+    },
+    {
+      "title": "Starred google/auto",
+      "href": "https://github.com/google/auto",
+      "repo": "google/auto",
+      "created_at": "2026-12-01T06:06:37Z"
+    },
     {
       "title": "Created branch fix/huggingface-default-router-base-url",
       "href": "https://github.com/tanvir-ux/pydantic-ai",
@@ -36,18 +48,6 @@
       "href": "https://github.com/PrefectHQ/fastmcp/pull/6918",
       "repo": "PrefectHQ/fastmcp",
       "created_at": "2026-11-29T21:20:47Z"
-    },
-    {
-      "title": "opened PR: Fix generate-cli crash on boolean array items schemas",
-      "href": "https://github.com/PrefectHQ/fastmcp/pull/6917",
-      "repo": "PrefectHQ/fastmcp",
-      "created_at": "2026-11-29T21:20:42Z"
-    },
-    {
-      "title": "opened PR: [Core] Reject malformed RAY_* env var values instead of silently coercing them",
-      "href": "https://github.com/ray-project/ray/pull/68658",
-      "repo": "ray-project/ray",
-      "created_at": "2026-11-29T21:19:11Z"
     }
   ]
 }
