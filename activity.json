@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-11T15:17:31Z",
+  "updated_at": "2026-12-12T09:42:13Z",
   "items": [
+    {
+      "title": "opened PR: [java] Model DatagramChannel for Pulse resource leaks",
+      "href": "https://github.com/meta/infer/pull/2358",
+      "repo": "meta/infer",
+      "created_at": "2026-12-12T07:04:39Z"
+    },
+    {
+      "title": "Created branch fix/socket-channel-resource-leak",
+      "href": "https://github.com/tanvir-ux/infer",
+      "repo": "tanvir-ux/infer",
+      "created_at": "2026-12-10T12:57:32Z"
+    },
     {
       "title": "closed PR: fix(http): send spaces in query parameters as %20, not +",
       "href": "https://github.com/pinecone-io/python-sdk/pull/707",
@@ -36,18 +48,6 @@
       "href": "https://github.com/google/auto/pull/2197",
       "repo": "google/auto",
       "created_at": "2026-12-08T19:22:30Z"
-    },
-    {
-      "title": "closed PR: Copy declaration annotations onto generated AutoValue builder methods.",
-      "href": "https://github.com/google/auto/pull/2195",
-      "repo": "google/auto",
-      "created_at": "2026-12-09T00:39:05Z"
-    },
-    {
-      "title": "opened PR: [java] Model SocketChannel and ServerSocketChannel for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2357",
-      "repo": "meta/infer",
-      "created_at": "2026-12-10T12:57:42Z"
     }
   ]
 }
