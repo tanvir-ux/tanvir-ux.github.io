@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-13T21:50:26Z",
+  "updated_at": "2026-12-14T14:22:36Z",
   "items": [
+    {
+      "title": "opened PR: Add Bangla LLM training stack",
+      "href": "https://github.com/tanvir-ux/bangla-llm/pull/1",
+      "repo": "tanvir-ux/bangla-llm",
+      "created_at": "2026-12-14T12:36:40Z"
+    },
     {
       "title": "Pushed to fix/socket-channel-resource-leak",
       "href": "https://github.com/tanvir-ux/infer/commit/50c7d98de306d228f9d063badd13bf381a330642",
@@ -42,12 +48,6 @@
       "href": "https://github.com/run-llama/llama_index/pull/24566",
       "repo": "run-llama/llama_index",
       "created_at": "2026-11-29T20:48:19Z"
-    },
-    {
-      "title": "closed PR: fix(schema): accept JSON schema properties with a leading underscore",
-      "href": "https://github.com/crewAIInc/crewAI/pull/9954",
-      "repo": "crewAIInc/crewAI",
-      "created_at": "2026-11-29T20:51:41Z"
     }
   ]
 }
