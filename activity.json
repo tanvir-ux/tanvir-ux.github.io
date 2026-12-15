@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-14T14:22:36Z",
+  "updated_at": "2026-12-15T14:03:26Z",
   "items": [
+    {
+      "title": "Created branch main",
+      "href": "https://github.com/tanvir-ux/bangla-llm",
+      "repo": "tanvir-ux/bangla-llm",
+      "created_at": "2026-12-14T12:12:51Z"
+    },
+    {
+      "title": "Starred PrefectHQ/fastmcp",
+      "href": "https://github.com/PrefectHQ/fastmcp",
+      "repo": "PrefectHQ/fastmcp",
+      "created_at": "2026-12-14T19:50:53Z"
+    },
+    {
+      "title": "merged PR: Add Bangla LLM training stack",
+      "href": "https://github.com/tanvir-ux/bangla-llm/pull/1",
+      "repo": "tanvir-ux/bangla-llm",
+      "created_at": "2026-12-14T14:59:21Z"
+    },
     {
       "title": "opened PR: Add Bangla LLM training stack",
       "href": "https://github.com/tanvir-ux/bangla-llm/pull/1",
@@ -30,24 +48,6 @@
       "href": "https://github.com/tanvir-ux/infer",
       "repo": "tanvir-ux/infer",
       "created_at": "2026-12-10T12:57:32Z"
-    },
-    {
-      "title": "closed PR: fix(http): send spaces in query parameters as %20, not +",
-      "href": "https://github.com/pinecone-io/python-sdk/pull/707",
-      "repo": "pinecone-io/python-sdk",
-      "created_at": "2026-11-24T14:01:46Z"
-    },
-    {
-      "title": "closed PR: [Bugfix][Frontend] Honor tool_choice and parallel_tool_calls in /tokenize",
-      "href": "https://github.com/vllm-project/vllm/pull/70679",
-      "repo": "vllm-project/vllm",
-      "created_at": "2026-12-05T05:50:50Z"
-    },
-    {
-      "title": "closed PR: fix(core): don't mutate the caller's chat_history in chat_with_tools",
-      "href": "https://github.com/run-llama/llama_index/pull/24566",
-      "repo": "run-llama/llama_index",
-      "created_at": "2026-11-29T20:48:19Z"
     }
   ]
 }
