@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-15T14:03:26Z",
+  "updated_at": "2026-12-16T08:39:49Z",
   "items": [
+    {
+      "title": "Pushed to main",
+      "href": "https://github.com/tanvir-ux/bangla-llm/commit/f43db729e0650913952ba94957a7a231e24c5880",
+      "repo": "tanvir-ux/bangla-llm",
+      "created_at": "2026-12-14T14:59:23Z"
+    },
+    {
+      "title": "Commented on [java] Model SocketChannel and ServerSocketChannel for Pulse resource leaks",
+      "href": "https://github.com/meta/infer/pull/2357#issuecomment-7738562262",
+      "repo": "meta/infer",
+      "created_at": "2026-12-15T14:37:08Z"
+    },
     {
       "title": "Created branch main",
       "href": "https://github.com/tanvir-ux/bangla-llm",
@@ -36,18 +48,6 @@
       "href": "https://github.com/tanvir-ux/infer",
       "repo": "tanvir-ux/infer",
       "created_at": "2026-12-12T07:04:30Z"
-    },
-    {
-      "title": "opened PR: [java] Model DatagramChannel for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2358",
-      "repo": "meta/infer",
-      "created_at": "2026-12-12T07:04:39Z"
-    },
-    {
-      "title": "Created branch fix/socket-channel-resource-leak",
-      "href": "https://github.com/tanvir-ux/infer",
-      "repo": "tanvir-ux/infer",
-      "created_at": "2026-12-10T12:57:32Z"
     }
   ]
 }
