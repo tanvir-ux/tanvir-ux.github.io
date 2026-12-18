@@ -1,53 +1,53 @@
 {
-  "updated_at": "2026-12-18T12:58:48Z",
+  "updated_at": "2026-12-18T22:09:20Z",
   "items": [
     {
-      "title": "merged PR: [java] Model asynchronous channels for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2363",
-      "repo": "meta/infer",
-      "created_at": "2026-12-18T12:52:34Z"
+      "title": "opened PR: Fix bias argument in histogram MSE calibration",
+      "href": "https://github.com/NVIDIA/Model-Optimizer/pull/3924",
+      "repo": "NVIDIA/Model-Optimizer",
+      "created_at": "2026-12-18T19:31:07Z"
     },
     {
-      "title": "merged PR: [java] Model PrintStream methods for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2362",
-      "repo": "meta/infer",
-      "created_at": "2026-12-18T12:50:56Z"
+      "title": "Forked NVIDIA/Model-Optimizer",
+      "href": "https://github.com/NVIDIA/Model-Optimizer",
+      "repo": "NVIDIA/Model-Optimizer",
+      "created_at": "2026-12-18T19:29:28Z"
     },
     {
-      "title": "Created branch fix/printstream-resource-leak",
-      "href": "https://github.com/tanvir-ux/infer",
-      "repo": "tanvir-ux/infer",
-      "created_at": "2026-12-17T18:20:18Z"
+      "title": "opened PR: fix(session/database): keep stored integers above 2^53 exact when rewriting state",
+      "href": "https://github.com/google/adk-go/pull/3027",
+      "repo": "google/adk-go",
+      "created_at": "2026-12-18T17:56:21Z"
     },
     {
-      "title": "Created branch master",
-      "href": "https://github.com/tanvir-ux/tanvir-ux.github.io",
-      "repo": "tanvir-ux/tanvir-ux.github.io",
-      "created_at": "2026-12-17T16:24:42Z"
+      "title": "Forked google/adk-go",
+      "href": "https://github.com/google/adk-go",
+      "repo": "google/adk-go",
+      "created_at": "2026-12-18T17:55:20Z"
     },
     {
-      "title": "opened PR: [java] Model asynchronous channels for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2363",
-      "repo": "meta/infer",
-      "created_at": "2026-12-17T18:20:31Z"
+      "title": "merged PR: ONNX GraphSurgeon: preserve local function overload tags",
+      "href": "https://github.com/NVIDIA/TensorRT/pull/5017",
+      "repo": "NVIDIA/TensorRT",
+      "created_at": "2026-12-18T17:21:18Z"
     },
     {
-      "title": "opened PR: [java] Model PrintStream methods for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2362",
-      "repo": "meta/infer",
-      "created_at": "2026-12-17T18:20:26Z"
+      "title": "opened PR: ONNX GraphSurgeon: preserve local function overload tags",
+      "href": "https://github.com/NVIDIA/TensorRT/pull/5017",
+      "repo": "NVIDIA/TensorRT",
+      "created_at": "2026-12-18T15:49:03Z"
     },
     {
-      "title": "merged PR: [java] Model DatagramChannel for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2358",
-      "repo": "meta/infer",
-      "created_at": "2026-12-17T13:30:26Z"
+      "title": "Forked NVIDIA/TensorRT",
+      "href": "https://github.com/NVIDIA/TensorRT",
+      "repo": "NVIDIA/TensorRT",
+      "created_at": "2026-12-18T15:48:40Z"
     },
     {
-      "title": "merged PR: [java] Model SocketChannel and ServerSocketChannel for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2357",
-      "repo": "meta/infer",
-      "created_at": "2026-12-16T11:37:56Z"
+      "title": "Created branch main",
+      "href": "https://github.com/tanvir-ux/tanvir-ux",
+      "repo": "tanvir-ux/tanvir-ux",
+      "created_at": "2026-12-17T16:26:34Z"
     }
   ]
 }
