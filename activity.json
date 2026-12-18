@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-18T05:35:57Z",
+  "updated_at": "2026-12-18T12:58:48Z",
   "items": [
+    {
+      "title": "merged PR: [java] Model asynchronous channels for Pulse resource leaks",
+      "href": "https://github.com/meta/infer/pull/2363",
+      "repo": "meta/infer",
+      "created_at": "2026-12-18T12:52:34Z"
+    },
+    {
+      "title": "merged PR: [java] Model PrintStream methods for Pulse resource leaks",
+      "href": "https://github.com/meta/infer/pull/2362",
+      "repo": "meta/infer",
+      "created_at": "2026-12-18T12:50:56Z"
+    },
+    {
+      "title": "Created branch fix/printstream-resource-leak",
+      "href": "https://github.com/tanvir-ux/infer",
+      "repo": "tanvir-ux/infer",
+      "created_at": "2026-12-17T18:20:18Z"
+    },
     {
       "title": "Created branch master",
       "href": "https://github.com/tanvir-ux/tanvir-ux.github.io",
@@ -30,24 +48,6 @@
       "href": "https://github.com/meta/infer/pull/2357",
       "repo": "meta/infer",
       "created_at": "2026-12-16T11:37:56Z"
-    },
-    {
-      "title": "Commented on [java] Model SocketChannel and ServerSocketChannel for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2357#issuecomment-7738562262",
-      "repo": "meta/infer",
-      "created_at": "2026-12-15T14:37:08Z"
-    },
-    {
-      "title": "Starred PrefectHQ/fastmcp",
-      "href": "https://github.com/PrefectHQ/fastmcp",
-      "repo": "PrefectHQ/fastmcp",
-      "created_at": "2026-12-14T19:50:53Z"
-    },
-    {
-      "title": "Pushed to fix/socket-channel-resource-leak",
-      "href": "https://github.com/tanvir-ux/infer/commit/50c7d98de306d228f9d063badd13bf381a330642",
-      "repo": "tanvir-ux/infer",
-      "created_at": "2026-12-12T06:53:34Z"
     }
   ]
 }
