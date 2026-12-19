@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-18T22:09:20Z",
+  "updated_at": "2026-12-19T05:26:08Z",
   "items": [
+    {
+      "title": "Created branch main",
+      "href": "https://github.com/tanvir-ux/bangla-llm",
+      "repo": "tanvir-ux/bangla-llm",
+      "created_at": "2026-12-17T16:24:35Z"
+    },
+    {
+      "title": "Pushed to fix/async-channel-resource-leak",
+      "href": "https://github.com/tanvir-ux/infer/commit/f2498e0b1aa5c4b6474165342aaf5b168ea44ceb",
+      "repo": "tanvir-ux/infer",
+      "created_at": "2026-12-18T09:14:00Z"
+    },
     {
       "title": "opened PR: Fix bias argument in histogram MSE calibration",
       "href": "https://github.com/NVIDIA/Model-Optimizer/pull/3924",
@@ -36,18 +48,6 @@
       "href": "https://github.com/NVIDIA/TensorRT/pull/5017",
       "repo": "NVIDIA/TensorRT",
       "created_at": "2026-12-18T15:49:03Z"
-    },
-    {
-      "title": "Forked NVIDIA/TensorRT",
-      "href": "https://github.com/NVIDIA/TensorRT",
-      "repo": "NVIDIA/TensorRT",
-      "created_at": "2026-12-18T15:48:40Z"
-    },
-    {
-      "title": "Created branch main",
-      "href": "https://github.com/tanvir-ux/tanvir-ux",
-      "repo": "tanvir-ux/tanvir-ux",
-      "created_at": "2026-12-17T16:26:34Z"
     }
   ]
 }
