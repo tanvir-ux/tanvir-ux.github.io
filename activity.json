@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-19T21:28:01Z",
+  "updated_at": "2026-12-20T05:16:25Z",
   "items": [
+    {
+      "title": "Created branch fix/histogram-mse-bias-arg",
+      "href": "https://github.com/tanvir-ux/Model-Optimizer",
+      "repo": "tanvir-ux/Model-Optimizer",
+      "created_at": "2026-12-18T19:29:45Z"
+    },
     {
       "title": "Created branch fix/session-database-int-precision",
       "href": "https://github.com/tanvir-ux/adk-go",
@@ -42,12 +48,6 @@
       "href": "https://github.com/tanvir-ux/bangla-llm",
       "repo": "tanvir-ux/bangla-llm",
       "created_at": "2026-12-17T16:24:35Z"
-    },
-    {
-      "title": "Pushed to fix/async-channel-resource-leak",
-      "href": "https://github.com/tanvir-ux/infer/commit/f2498e0b1aa5c4b6474165342aaf5b168ea44ceb",
-      "repo": "tanvir-ux/infer",
-      "created_at": "2026-12-18T09:14:00Z"
     }
   ]
 }
