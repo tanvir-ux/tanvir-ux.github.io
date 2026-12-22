@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-22T14:18:53Z",
+  "updated_at": "2026-12-22T23:17:20Z",
   "items": [
+    {
+      "title": "Commented on PR: [java] Model URLClassLoader for Pulse resource leaks",
+      "href": "https://github.com/meta/infer/pull/2368#discussion_r5021611016",
+      "repo": "meta/infer",
+      "created_at": "2026-12-22T17:57:04Z"
+    },
+    {
+      "title": "Reviewed PR: [java] Model URLClassLoader for Pulse resource leaks",
+      "href": "https://github.com/meta/infer/pull/2368",
+      "repo": "meta/infer",
+      "created_at": "2026-12-22T17:57:09Z"
+    },
     {
       "title": "opened PR: [java] Model URLClassLoader for Pulse resource leaks",
       "href": "https://github.com/meta/infer/pull/2368",
@@ -36,18 +48,6 @@
       "href": "https://github.com/tanvir-ux/infer",
       "repo": "tanvir-ux/infer",
       "created_at": "2026-12-19T11:17:49Z"
-    },
-    {
-      "title": "Created branch fix/histogram-mse-bias-arg",
-      "href": "https://github.com/tanvir-ux/Model-Optimizer",
-      "repo": "tanvir-ux/Model-Optimizer",
-      "created_at": "2026-12-18T19:29:45Z"
-    },
-    {
-      "title": "Created branch fix/session-database-int-precision",
-      "href": "https://github.com/tanvir-ux/adk-go",
-      "repo": "tanvir-ux/adk-go",
-      "created_at": "2026-12-18T17:55:36Z"
     }
   ]
 }
