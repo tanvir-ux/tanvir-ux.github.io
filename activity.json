@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-23T06:14:23Z",
+  "updated_at": "2026-12-23T14:00:01Z",
   "items": [
+    {
+      "title": "merged PR: [java] Model URLClassLoader for Pulse resource leaks",
+      "href": "https://github.com/meta/infer/pull/2368",
+      "repo": "meta/infer",
+      "created_at": "2026-12-23T11:00:46Z"
+    },
+    {
+      "title": "Pushed to fix/scanner-methods-resource-leak",
+      "href": "https://github.com/tanvir-ux/infer/commit/d25c06f717a3db6e6974ef34f60da193a8d4e624",
+      "repo": "tanvir-ux/infer",
+      "created_at": "2026-12-22T17:43:35Z"
+    },
+    {
+      "title": "Pushed to fix/urlclassloader-resource-leak",
+      "href": "https://github.com/tanvir-ux/infer/commit/dbd24174d76cf8b18ad98fe13f47138728816ea5",
+      "repo": "tanvir-ux/infer",
+      "created_at": "2026-12-22T17:56:58Z"
+    },
     {
       "title": "Commented on PR: [java] Model URLClassLoader for Pulse resource leaks",
       "href": "https://github.com/meta/infer/pull/2368#discussion_r5021611016",
@@ -30,24 +48,6 @@
       "href": "https://github.com/meta/infer/pull/2366",
       "repo": "meta/infer",
       "created_at": "2026-12-22T11:52:21Z"
-    },
-    {
-      "title": "merged PR: [java] Model ObjectInputStream and ObjectOutputStream methods for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2365",
-      "repo": "meta/infer",
-      "created_at": "2026-12-22T11:46:37Z"
-    },
-    {
-      "title": "Created branch fix/onnx-gs-function-overload",
-      "href": "https://github.com/tanvir-ux/TensorRT",
-      "repo": "tanvir-ux/TensorRT",
-      "created_at": "2026-12-18T15:48:46Z"
-    },
-    {
-      "title": "Created branch fix/object-stream-resource-leak",
-      "href": "https://github.com/tanvir-ux/infer",
-      "repo": "tanvir-ux/infer",
-      "created_at": "2026-12-19T11:17:49Z"
     }
   ]
 }
