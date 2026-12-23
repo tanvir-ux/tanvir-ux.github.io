@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-23T14:00:01Z",
+  "updated_at": "2026-12-23T23:12:38Z",
   "items": [
+    {
+      "title": "merged PR: [java] Model Scanner methods for Pulse resource leaks",
+      "href": "https://github.com/meta/infer/pull/2367",
+      "repo": "meta/infer",
+      "created_at": "2026-12-23T16:55:54Z"
+    },
+    {
+      "title": "Commented on fix(session/database): keep stored integers above 2^53 exact when rewriting state",
+      "href": "https://github.com/google/adk-go/pull/3027#issuecomment-7997168300",
+      "repo": "google/adk-go",
+      "created_at": "2026-12-23T14:55:33Z"
+    },
     {
       "title": "merged PR: [java] Model URLClassLoader for Pulse resource leaks",
       "href": "https://github.com/meta/infer/pull/2368",
@@ -36,18 +48,6 @@
       "href": "https://github.com/meta/infer/pull/2368",
       "repo": "meta/infer",
       "created_at": "2026-12-22T13:39:39Z"
-    },
-    {
-      "title": "opened PR: [java] Model Scanner methods for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2367",
-      "repo": "meta/infer",
-      "created_at": "2026-12-22T13:39:32Z"
-    },
-    {
-      "title": "merged PR: [java] Model WatchService and FileSystems.newFileSystem for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2366",
-      "repo": "meta/infer",
-      "created_at": "2026-12-22T11:52:21Z"
     }
   ]
 }
