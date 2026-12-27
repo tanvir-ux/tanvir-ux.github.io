@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-27T13:35:54Z",
+  "updated_at": "2026-12-27T22:26:40Z",
   "items": [
+    {
+      "title": "Created branch fix/formatter-resource-leak",
+      "href": "https://github.com/tanvir-ux/infer",
+      "repo": "tanvir-ux/infer",
+      "created_at": "2026-12-26T22:50:49Z"
+    },
     {
       "title": "opened PR: [java] Model java.util.logging.FileHandler for Pulse resource leaks",
       "href": "https://github.com/meta/infer/pull/2373",
@@ -42,12 +48,6 @@
       "href": "https://github.com/google/adk-go/pull/3027#issuecomment-7997168300",
       "repo": "google/adk-go",
       "created_at": "2026-12-23T14:55:33Z"
-    },
-    {
-      "title": "merged PR: [java] Model URLClassLoader for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2368",
-      "repo": "meta/infer",
-      "created_at": "2026-12-23T11:00:46Z"
     }
   ]
 }
