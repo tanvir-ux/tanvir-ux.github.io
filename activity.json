@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-27T05:58:00Z",
+  "updated_at": "2026-12-27T13:35:54Z",
   "items": [
+    {
+      "title": "opened PR: [java] Model java.util.logging.FileHandler for Pulse resource leaks",
+      "href": "https://github.com/meta/infer/pull/2373",
+      "repo": "meta/infer",
+      "created_at": "2026-12-27T11:59:55Z"
+    },
+    {
+      "title": "opened PR: [java] Model file-opening java.util.Formatter constructors for Pulse resource leaks",
+      "href": "https://github.com/meta/infer/pull/2372",
+      "repo": "meta/infer",
+      "created_at": "2026-12-27T11:59:33Z"
+    },
+    {
+      "title": "Created branch fix/filehandler-resource-leak",
+      "href": "https://github.com/tanvir-ux/infer",
+      "repo": "tanvir-ux/infer",
+      "created_at": "2026-12-26T22:58:22Z"
+    },
+    {
+      "title": "opened PR: [java] Model DataInputStream and DataOutputStream methods for Pulse resource leaks",
+      "href": "https://github.com/meta/infer/pull/2371",
+      "repo": "meta/infer",
+      "created_at": "2026-12-27T10:15:37Z"
+    },
     {
       "title": "Created branch fix/data-stream-usage-resource-leak",
       "href": "https://github.com/tanvir-ux/infer",
@@ -24,30 +48,6 @@
       "href": "https://github.com/meta/infer/pull/2368",
       "repo": "meta/infer",
       "created_at": "2026-12-23T11:00:46Z"
-    },
-    {
-      "title": "Pushed to fix/scanner-methods-resource-leak",
-      "href": "https://github.com/tanvir-ux/infer/commit/d25c06f717a3db6e6974ef34f60da193a8d4e624",
-      "repo": "tanvir-ux/infer",
-      "created_at": "2026-12-22T17:43:35Z"
-    },
-    {
-      "title": "Pushed to fix/urlclassloader-resource-leak",
-      "href": "https://github.com/tanvir-ux/infer/commit/dbd24174d76cf8b18ad98fe13f47138728816ea5",
-      "repo": "tanvir-ux/infer",
-      "created_at": "2026-12-22T17:56:58Z"
-    },
-    {
-      "title": "Commented on PR: [java] Model URLClassLoader for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2368#discussion_r5021611016",
-      "repo": "meta/infer",
-      "created_at": "2026-12-22T17:57:04Z"
-    },
-    {
-      "title": "Reviewed PR: [java] Model URLClassLoader for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2368",
-      "repo": "meta/infer",
-      "created_at": "2026-12-22T17:57:09Z"
     }
   ]
 }
