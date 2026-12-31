@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-31T06:46:21Z",
+  "updated_at": "2026-12-31T19:58:25Z",
   "items": [
+    {
+      "title": "Created branch fix/memory-extraction-lock",
+      "href": "https://github.com/tanvir-ux/gemini-cli",
+      "repo": "tanvir-ux/gemini-cli",
+      "created_at": "2026-12-30T18:44:15Z"
+    },
+    {
+      "title": "Created branch fix/expected-inplace-vector-exception-safety",
+      "href": "https://github.com/tanvir-ux/cccl",
+      "repo": "tanvir-ux/cccl",
+      "created_at": "2026-12-30T18:37:42Z"
+    },
     {
       "title": "Forked a2aproject/a2a-go",
       "href": "https://github.com/a2aproject/a2a-go",
@@ -36,18 +48,6 @@
       "href": "https://github.com/tanvir-ux/infer",
       "repo": "tanvir-ux/infer",
       "created_at": "2026-12-26T22:50:49Z"
-    },
-    {
-      "title": "opened PR: [java] Model java.util.logging.FileHandler for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2373",
-      "repo": "meta/infer",
-      "created_at": "2026-12-27T11:59:55Z"
-    },
-    {
-      "title": "opened PR: [java] Model file-opening java.util.Formatter constructors for Pulse resource leaks",
-      "href": "https://github.com/meta/infer/pull/2372",
-      "repo": "meta/infer",
-      "created_at": "2026-12-27T11:59:33Z"
     }
   ]
 }
